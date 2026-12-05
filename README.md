@@ -4,7 +4,7 @@ Computer Engineering student at İzmir Institute of Technology. I work on on-dev
 
 ## Now
 
-- **On-device ML at HubX.** ML engineer on the DeviceLab team since July 2026. I build a real-time talking avatar that runs on the phone with no server: a lip-sync model distilled from a server-grade teacher, an emotion model that runs on the Apple Neural Engine, and Swift/Metal and Kotlin/OpenGL ES libraries that hold 30 fps.
+- **On-device ML at HubX.** Machine learning engineer since July 2026, working on models that run entirely on the phone, in real time and without a server.
 - **[Quixes](https://quixes.com).** Reviews pull requests, tests the app with AI personas on your own computer and brings the results into the team's workspace. TypeScript and Node. Try it on the [playground repo](https://github.com/ugurcavusoglu/quixes-playground).
 - **UX-Lab** (private). The usability lab behind Quixes: AI agents play personas on real simulators and browsers, judge what they see against WCAG, Nielsen's heuristics and platform guidelines, and keep only findings with evidence.
 - **An AI software company** (private). A multi-agent delivery system on Claude Code: issues are triaged, implemented, reviewed and merged through GitHub with fixed merge gates.
