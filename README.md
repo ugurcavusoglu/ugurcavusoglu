@@ -2,52 +2,45 @@
 
 Computer Engineering student at İzmir Institute of Technology. I work on on-device machine learning and build products end to end: model, backend, mobile client and deployment.
 
-## Work
+**Machine Learning Engineer at HubX** (since July 2026): on-device machine learning, models that run entirely on the phone, in real time and without a server.
 
-**Machine Learning Engineer at HubX** (since July 2026). On-device machine learning: models that run entirely on the phone, in real time and without a server.
+## [Quixes](https://quixes.com): know what to fix before you merge
 
-## Projects
+Code review looks at the code; whether a screen still makes sense to a first-time user usually comes out after release. Quixes gives every change both looks before it ships: it reviews the pull request and tests the running app with AI personas, then brings the results into the team's workspace.
 
-### [İYTE Mobile](https://iytemobil.com)
+- **Findings have to survive.** Deterministic tools run first (gitleaks, osv-scanner, ESLint), an agent reviews the change against the team's rules and the language's own, and a separate agent tries to disprove every finding. Each finding that stays names the file, the line, the rule it breaks and a suggested fix.
+- **Accuracy is measured, not claimed.** A labelled set of changes with planted problems and clean decoys gives the reviewer's precision and recall.
+- **Real usability tests.** Personas use the app on real iOS and Android simulators and in browsers and report what blocked them, with screenshots and the principle each finding breaks (WCAG 2.2, Nielsen, Apple and Android guidelines).
+- **Your code stays with you.** Reviews and persona tests run on your own machine with your own Claude login. The hosted workspace keeps organizations, teams and projects, signed in with GitHub.
+- **Built with** TypeScript and Node, zero-dependency scripts for the lab, Playwright and mobile-mcp for device sessions.
 
-A campus app for İzmir Institute of Technology students, built and run solo: mobile app, API, admin panel, scrapers, website and infrastructure. Live on the [App Store](https://apps.apple.com/tr/app/i-yte-mobile/id6761460550) and [Google Play](https://play.google.com/store/apps/details?id=com.iytemobil.app).
+Try it on the [playground repo](https://github.com/ugurcavusoglu/quixes-playground).
 
-- **Mobile:** React Native and Expo. Social feed, real-time chat, clubs and events, carpooling, bus schedules, cafeteria menus, push notifications.
-- **Backend:** NestJS, PostgreSQL (Prisma), MongoDB for chat, Redis, Socket.IO.
-- **Infrastructure:** Docker on Ubuntu, Nginx with rate limiting, Suricata IDS and Wazuh SIEM.
-- **Also:** React admin panel, Python scrapers and a [Next.js website](https://github.com/ugurcavusoglu/iytemobil_website).
+## [İYTE Mobile](https://iytemobil.com): campus life in one app
 
-### [Quixes](https://quixes.com)
+İYTE Mobile brings what İzmir Institute of Technology students check every day into one app and adds a social layer on top: feed, real-time chat, clubs and events, carpooling, live buses, cafeteria and dorm menus, restaurants and push notifications. I designed, built and run it alone, and it is live on the [App Store](https://apps.apple.com/tr/app/i-yte-mobile/id6761460550) and [Google Play](https://play.google.com/store/apps/details?id=com.iytemobil.app).
 
-Know what to fix before you merge. Quixes reviews pull requests, tests the app with AI personas on your own computer and brings the results into the team's workspace: organizations, teams and projects connected to GitHub. TypeScript and Node. Try it on the [playground repo](https://github.com/ugurcavusoglu/quixes-playground).
+- **Backend:** NestJS with 547 REST endpoints in 49 modules, PostgreSQL through Prisma (88 models), MongoDB for chat, Redis, Socket.IO for real time, and 205 test files.
+- **Mobile:** React Native and Expo, 82 screens in Turkish and English, push notifications through Expo.
+- **Data:** Python scrapers keep bus, minibus and dolmuş timetables, school and dorm menus and restaurants up to date.
+- **Queues:** BullMQ on Redis for background jobs.
+- **Infrastructure:** Docker on a self-managed Ubuntu server, Nginx with rate limiting, Suricata IDS and Wazuh SIEM.
+- **Also:** a React admin panel and a [Next.js website](https://github.com/ugurcavusoglu/iytemobil_website).
 
-### UX-Lab (private)
+Numbers as of November 2026.
 
-The usability lab behind Quixes. AI agents play realistic personas on real iOS and Android simulators and in browsers, use the product's flows like a first-time user, and judge what they see against a catalog of more than 250 HCI principles (WCAG 2.2, Nielsen, Shneiderman, Apple and Android guidelines). Every finding is verified with screenshots, accessibility data or code references before it reaches the report, and confirmed findings become regression tests. It also simulates how different user segments would receive a change.
+## Also building (private)
 
-### Sinyal (private)
-
-A social media studio that runs on a laptop. From a product's repository or website it extracts the brand, captures screens and recordings, writes post ideas, renders videos and visuals, plans a calendar and publishes to Instagram, Facebook, TikTok, X and YouTube. Results that are entered back teach the weekly plan which features and formats work.
-
-### Social Lab (private)
-
-Social listening for any product: finds public conversations about the problem a product solves on YouTube and Turkish sites, masks personal data, and drafts transparent reply suggestions for a social media team. It also collects the features people ask for. Now part of Sinyal as its listening screen.
-
-### An AI software company (private)
-
-A multi-agent delivery system on Claude Code: issues are triaged, planned, implemented, tested, reviewed and merged through GitHub with fixed merge gates. Quixes, UX-Lab and Sinyal are built with it.
-
-## Research
-
-- [**Reward granularity in RLVR, re-measured**](https://github.com/ugurcavusoglu/reward-granularity-reproduction): we re-evaluated the five public GRPO checkpoints of a 2026 paper on GSM8K. The paper's 10-point lead for process reward did not reproduce; outcome reward scored highest. Includes a Turkish GRPO extension.
-- [**Alignment via DPO**](https://github.com/ugurcavusoglu/Alignment-via-DPO): TinyLlama-1.1B aligned with SFT and DPO using LoRA on HH-RLHF.
-- [**NLP model benchmark**](https://github.com/ugurcavusoglu/NLP_Midterm): classical, recurrent and transformer models compared on five NLP tasks.
+- **UX-Lab:** the usability lab behind Quixes. AI agents play realistic personas on real simulators and browsers, judge what they see against more than 250 HCI principles, verify every finding with evidence and turn confirmed findings into regression tests.
+- **Sinyal:** a social media studio that extracts a product's brand from its repository or website, writes post ideas, renders videos and visuals, plans a calendar and publishes to Instagram, Facebook, TikTok, X and YouTube.
+- **Social Lab:** social listening for any product. It finds public conversations about the problem a product solves, masks personal data and drafts transparent reply suggestions for a social media team. Now Sinyal's listening screen.
+- **An AI software company:** a multi-agent delivery system on Claude Code that triages, plans, implements, tests, reviews and merges work through GitHub with fixed merge gates. Quixes, UX-Lab and Sinyal are built with it.
 
 ## What I work on
 
 - **On-device ML:** knowledge distillation, quantization and LoRA fine-tuning; shipping models with Core ML and on mobile NPUs; measuring latency and memory on real devices.
 - **Computer vision:** segmentation, detection and tracking with PyTorch and OpenCV.
-- **Language models:** SFT, DPO and GRPO training, evaluation and reproducing published results.
+- **Language models:** SFT, DPO and GRPO training and evaluation.
 - **AI agents:** multi-agent systems on Claude Code and MCP, with tests and review gates for what agents produce.
 - **Mobile:** Swift and Metal, Kotlin, React Native and Expo, Flutter.
 - **Backend and infrastructure:** NestJS, FastAPI, PostgreSQL, MongoDB, Redis, Docker, Nginx, Linux server hardening and security monitoring.
